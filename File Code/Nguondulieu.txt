@@ -1,0 +1,11 @@
+https://vaers.hhs.gov/eSubDownload/index.jsp?fn=2023VAERSDATA.csv
+
+
+- 
+hduser@master:~$ $SPARK_HOME/sbin/start-master.sh
+starting org.apache.spark.deploy.master.Master, logging to /usr/local/spark/logs/spark-hduser-org.apache.spark.deploy.master.Master-1-master.out
+
+-
+hdfs --daemon start datanode
+yarn --daemon start nodemanager
+hdfs --daemon start datanode
